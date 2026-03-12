@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="todo">
+  <main class="container">
+    <header class="header row">
+      <div>
+        <h1 class="title">Todo List</h1>
+        <p class="subtitle">Qilmoqchi bulgan rejalarizni shu yerga yozing !</p>
+      </div>
+      <a class="btn ghost" href="index.html">← Home</a>
+    </header>
+
+    <section class="panel">
+      <form id="todoForm" class="row gap" autocomplete="off">
+        <input id="todoInput" class="input" type="text" placeholder="Yanga eslatma ..." maxlength="120" required />
+        <button class="btn primary" type="submit">Add</button>
+        <button id="todoClearAll" class="btn" type="button">Clear all</button>
+      </form>
+      <div class="divider"></div>
+      <ul id="todoList" class="list" aria-label="Todo items"></ul>
+      <p id="todoEmpty" class="muted small">Eslatmalar yoq .</p>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

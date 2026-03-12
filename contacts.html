@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Book</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contacts">
+  <main class="container">
+    <header class="header row">
+      <div>
+        <h1 class="title">Contact Book</h1>
+        <p class="subtitle">Add, edit, delete — stored locally.</p>
+      </div>
+      <a class="btn ghost" href="index.html">← Home</a>
+    </header>
+
+    <section class="panel">
+      <form id="contactForm" class="stack" autocomplete="off">
+        <div class="grid-2">
+          <div class="field">
+            <label class="label" for="contactName">Name</label>
+            <input id="contactName" class="input" type="text" maxlength="60" required />
+          </div>
+          <div class="field">
+            <label class="label" for="contactPhone">Phone</label>
+            <input id="contactPhone" class="input" type="tel" maxlength="30" placeholder="+998-98-765-43-21" />
+          </div>
+          
+
+        <div class="row gap">
+          <button id="contactSave" class="btn primary" type="submit">Save</button>
+          <button id="contactClearAll" class="btn" type="button">Clear all</button>
+        </div>
+      </form>
+
+      <div class="divider"></div>
+
+      <div class="row gap wrap">
+        <input id="contactSearch" class="input" type="search" placeholder="Search..." />
+        <span id="contactCount" class="muted small"></span>
+      </div>
+      <ul id="contactList" class="list" aria-label="Contacts"></ul>
+      <p id="contactEmpty" class="muted small">Yangi kontactlar yoq.</p>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

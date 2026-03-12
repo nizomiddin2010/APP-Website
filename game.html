@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Don-Don Ziki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="game">
+  <main class="container">
+    <header class="header">
+      <div class="row wrap">
+        <div>
+          <h1 class="title">Don-Don Ziki</h1>
+          <p class="subtitle">Player vs Bot — ✌️ ✊ ✋</p>
+        </div>
+        <div class="row gap wrap">
+          <a class="btn ghost" href="index.html">← Home</a>
+          <button id="rpsReset" class="btn" type="button">Restart</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="scorebar" aria-label="Scoreboard">
+        <div class="score">
+          <span class="muted">Player</span>
+          <span id="rpsPlayerScore" class="score-num mono">0</span>
+        </div>
+        <div class="score">
+          <span class="muted">Round</span>
+          <span id="rpsRound" class="score-num mono">0</span>
+        </div>
+        <div class="score">
+          <span class="muted">Bot</span>
+          <span id="rpsBotScore" class="score-num mono">0</span>
+        </div>
+      </div>
+
+      <div id="rpsMessage" class="rps-message" aria-live="polite">Bosing 👇</div>
+
+      <div class="rps-board" role="group" aria-label="Don-Don Ziki board">
+        <div class="rps-cell pick" id="rpsPlayerPick" aria-label="Player pick">—</div>
+        <div class="rps-cell vs mono" aria-label="Versus">VS</div>
+        <div class="rps-cell pick" id="rpsBotPick" aria-label="Bot pick">—</div>
+
+        <button class="rps-cell choice" type="button" data-choice="paper" aria-label="Paper">
+          <span class="rps-emoji" aria-hidden="true">✋</span>
+          <span class="muted small">Qog'oz</span>
+        </button>
+        <button class="rps-cell choice" type="button" data-choice="scissors" aria-label="Scissors">
+          <span class="rps-emoji" aria-hidden="true">✌️</span>
+          <span class="muted small">Qaychi</span>
+        </button>
+        <button class="rps-cell choice" type="button" data-choice="rock" aria-label="Rock">
+          <span class="rps-emoji" aria-hidden="true">✊</span>
+          <span class="muted small">Tosh</span>
+        </button>
+      </div>
+
+      <p class="muted small" style="margin:12px 0 0">
+        Tip: Uynash uchun tugmalarga bosing ! <span class="mono"></span>
+      </p>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

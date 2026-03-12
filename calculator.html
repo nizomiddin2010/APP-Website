@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="calculator">
+  <main class="container">
+    <header class="header row">
+      <div>
+        <h1 class="title">Calculator</h1>
+        <p class="subtitle">Type an expression or use buttons.</p>
+      </div>
+      <a class="btn ghost" href="index.html">← Home</a>
+    </header>
+
+    <section class="panel">
+      <label class="label" for="calcInput">Expression</label>
+      <input id="calcInput" class="input mono" type="text" inputmode="decimal" placeholder="Birnima yozing" />
+      <div class="row gap"><br><br>
+        <button id="calcEval" class="btn primary" type="button">Calculate</button>
+        <button id="calcClear" class="btn" type="button">Clear</button>
+      </div>
+      <div class="divider"></div>
+      <div class="calc">
+        <div id="calcDisplay" class="calc-display mono" aria-live="polite">0</div>
+        <div class="calc-keys" aria-label="Calculator keys">
+          <button class="key" data-key="7" type="button">7</button>
+          <button class="key" data-key="8" type="button">8</button>
+          <button class="key" data-key="9" type="button">9</button>
+          <button class="key op" data-key="/" type="button">÷</button>
+
+          <button class="key" data-key="4" type="button">4</button>
+          <button class="key" data-key="5" type="button">5</button>
+          <button class="key" data-key="6" type="button">6</button>
+          <button class="key op" data-key="*" type="button">×</button>
+
+          <button class="key" data-key="1" type="button">1</button>
+          <button class="key" data-key="2" type="button">2</button>
+          <button class="key" data-key="3" type="button">3</button>
+          <button class="key op" data-key="-" type="button">−</button>
+
+          <button class="key" data-key="0" type="button">0</button>
+          <button class="key" data-key="." type="button">.</button>
+
+          <button class="key good" data-action="equals" type="button">=</button>
+          <button class="key op" data-key="+" type="button">+</button>
+        </div>
+        <p class="muted small">
+          Note: <span class="mono">Nmadur yozing</span>
+        </p>
+      </div>
+    </section>
+
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
